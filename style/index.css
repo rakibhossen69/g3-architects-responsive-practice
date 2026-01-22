@@ -102,13 +102,44 @@ main {
     grid-template-columns: repeat(2,1fr);
     gap: 20px;
 }
-
+/* fact-card style */
+.facts-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.fact-card{
+    border: 2px solid blue;
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.fact-number{
+    font-size: 2.8rem;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+.fact-name{
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 7px;
+}
+#fact-title {
+    text-align: center;
+}
+.fact-discrivsion{
+    max-width: 540px;
+    margin: 20px auto;
+}
 
 /* responsive media query */
 @media screen and (max-width:576px) {
     .navbar ,
     .nav-links,
-    .teams{
+    .teams,
+    .facts-container{
         flex-direction: column;
     }
     .team-img-container{
